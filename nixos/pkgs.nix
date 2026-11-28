@@ -54,6 +54,7 @@
     brightnessctl
     gcc
     swaybg
+    ironbar
     bibata-cursors
     wl-clipboard
     libnotify
