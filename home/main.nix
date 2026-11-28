@@ -5,6 +5,7 @@
 {
   imports = [
     ./git.nix
+    ./cursor.nix
     ./vicinae/vicinae.nix
     ./1password.nix
     ./ssh.nix
