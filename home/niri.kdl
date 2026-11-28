@@ -5,6 +5,14 @@
 spawn-at-startup "1password" "--silent"
 spawn-at-startup "swaybg" "-i" "/home/hei/.config/wallpaper/wallpaper.jpg" "-m" "fill"
 
+cursor {
+    xcursor-theme "bibata_modern_ice"
+    xcursor-size 16
+
+    hide-when-typing
+    hide-after-inactive-ms 1500
+}
+
 input {
     keyboard {
         xkb {

@@ -54,6 +54,7 @@
     brightnessctl
     gcc
     swaybg
+    bibata-cursors
     wl-clipboard
     libnotify
     mako
