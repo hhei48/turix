@@ -5,7 +5,7 @@
   nixpkgs.config.allowUnfree = true;
 
   fonts.packages = with pkgs; [
-    manrope
+    inter
   ];
 
 
