@@ -4,6 +4,13 @@
   # Software
   nixpkgs.config.allowUnfree = true;
 
+  fonts.packages = with pkgs; [
+    manrope
+  ];
+
+
+
+
   # Packages
   environment.systemPackages = with pkgs; [
     # Terminal
