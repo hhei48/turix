@@ -11,6 +11,9 @@
     variant = "";
   };
 
+  # For ironbar battery status
+  services.upower.enable = true;
+
   # Themeing
   stylix = {
     # enable = true;
