@@ -31,9 +31,22 @@
   # Ly display manager
   services.displayManager.ly = {
     enable = true;
+    # config reference: ly/res/config.lua
     settings = {
       # bigclock = true;
       animation = "matrix";
+      session_log = "./local/state/ly/session.log";
+      restart_key = "null";
+      hide_borders = "true";
+      corner_bottom_left = "";
+      corner_bottom_right = "";
+      corner_top_left = "shutdown,britup,britdown,password";
+      corner_top_right = "";
+      colormix_col1 = "0xFF3DDC84";
+      colormix_col2 = "0xFF87CEEB";
+      colormix_col2 = "0x20FFFFFF";
+      clear_password = "true";
+      blank_box = "false";
     };
   };
 
