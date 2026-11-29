@@ -40,9 +40,9 @@
       corner_bottom_right = "";
       corner_top_left = "shutdown,password";
       corner_top_right = "britdown,britup";
-      colormix_col1 = "0x001090E8";
-      colormix_col2 = "0x007CCF00";
-      colormix_col3 = "0x00D8A000";
+      colormix_col1 = "0x0000FF00";
+      colormix_col2 = "0x000000FF";
+      colormix_col3 = "0x00FFFFFF";
       clear_password = "true";
     };
   };
