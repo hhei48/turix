@@ -27,7 +27,7 @@
       "${config.home.homeDirectory}/turix/home/vicinae/settings.json";
     # Ironbar
     "ironbar/config.yaml".source = config.lib.file.mkOutOfStoreSymlink
-      "${config.home.homeDirectory}/turix/home/ironbar/config.json";
+      "${config.home.homeDirectory}/turix/home/ironbar/config.yaml";
     "ironbar/style.css".source = config.lib.file.mkOutOfStoreSymlink
       "${config.home.homeDirectory}/turix/home/ironbar/style.css";
   };
