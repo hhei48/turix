@@ -27,7 +27,15 @@
     extraGroups = [ "networkmanager" "wheel" "podman" ];
     # Set the password with passwd
   };
-  
+
+  # Ly display manager
+  services.displayManager.ly = {
+    enable = true;
+    settings = {
+      bigclock = true;
+    };
+  };
+
   virtualisation.podman = {
     enable = true;
     dockerCompat = true; # Creates a symlink from docker to podman

@@ -2,17 +2,17 @@
 
 {
   # Auto login from TTY
-  services.getty = {
-    autologinUser = "hei";
-    autologinOnce = true;
-  };
-  # Autostart Niri from TTY1, only do it once
-  environment.loginShellInit = ''
-    if [ "$(tty)" = "/dev/tty1" ] && [ ! -f "/dev/shm/niri-started" ]; then
-      touch "/dev/shm/niri-started"
-      exec niri-session
-    fi
-  '';
+  # services.getty = {
+  #   autologinUser = "hei";
+  #   autologinOnce = true;
+  # };
+  # # Autostart Niri from TTY1, only do it once
+  # environment.loginShellInit = ''
+  #   if [ "$(tty)" = "/dev/tty1" ] && [ ! -f "/dev/shm/niri-started" ]; then
+  #     touch "/dev/shm/niri-started"
+  #     exec niri-session
+  #   fi
+  # '';
 
   # Btop, enable root owner to detect GPU
   security.wrappers.btop = {
@@ -26,6 +26,10 @@
   programs.nh = {
     enable = true;
     flake = "/home/hei/turix";
+    clean = {
+      enable = true;
+      extraArgs = "--keep 3";
+    }
   };
 
   # Niri

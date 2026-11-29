@@ -25,11 +25,11 @@
   programs.dconf.enable = true;
 
   # Keyring
-  services.gnome.gnome-keyring.enable = true;
-  services.dbus.packages = with pkgs; [
-    gnome-keyring
-    gcr_4
-  ];
-  security.pam.services.login.enableGnomeKeyring = true;
-
+  # services.gnome.gnome-keyring.enable = true;
+  # services.dbus.packages = with pkgs; [
+  #   gnome-keyring
+  #   gcr_4
+  # ];
+  # security.pam.services.login.enableGnomeKeyring = true;
+  #
 }

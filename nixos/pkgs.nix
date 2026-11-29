@@ -8,9 +8,6 @@
     inter
   ];
 
-
-
-
   # Packages
   environment.systemPackages = with pkgs; [
     # Terminal
