@@ -32,8 +32,8 @@
   services.displayManager.ly = {
     enable = true;
     settings = {
-      bigclock = true;
-      animation = "colormix";
+      # bigclock = true;
+      animation = "doom";
     };
   };
 
