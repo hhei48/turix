@@ -1,0 +1,21 @@
+position: top
+height: 32
+start:
+- type: focused
+  icon_size: 16
+center:
+- type: clock
+end:
+- type: tray
+- type: sys_info
+  format:
+  - '{cpu_percent}% '
+  - '{memory_percent}% '
+  interval:
+    cpu: 1
+- type: battery
+margin:
+  top: 0
+  bottom: -6
+  left: 16
+  right: 16

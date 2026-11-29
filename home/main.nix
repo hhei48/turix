@@ -25,6 +25,11 @@
     # Vicinae
     "vicinae/settings.json".source = config.lib.file.mkOutOfStoreSymlink
       "${config.home.homeDirectory}/turix/home/vicinae/settings.json";
+    # Ironbar
+    "ironbar/config.yaml".source = config.lib.file.mkOutOfStoreSymlink
+      "${config.home.homeDirectory}/turix/home/ironbar/config.json";
+    "ironbar/style.css".source = config.lib.file.mkOutOfStoreSymlink
+      "${config.home.homeDirectory}/turix/home/ironbar/style.css";
   };
 dconf.settings."org/gnome/desktop/interface".color-scheme = "prefer-dark";
 

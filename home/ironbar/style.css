@@ -1,0 +1,13 @@
+.background,
+#bar,
+#bar #start,
+#bar #center,
+#bar #end,
+.widget,
+.widget * {
+  background-color: transparent;
+  background-image: none;
+  box-shadow: none;
+  border: none;
+}
+
