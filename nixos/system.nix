@@ -42,7 +42,7 @@
       corner_top_right = "britdown,britup";
       colormix_col1 = "0x001090E8";
       colormix_col2 = "0x007CCF00";
-      colormix_col3 = "0x00FF6EA0";
+      colormix_col3 = "0x00FFC800";
       clear_password = "true";
     };
   };
