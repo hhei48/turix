@@ -26,10 +26,9 @@
   programs.nh = {
     enable = true;
     flake = "/home/hei/turix";
-    clean = {
-      enable = true;
-      extraArgs = "--keep 3";
-    };
+    # nh clean all
+    # Only 1 previous configuration remains
+    clean.enable = true;
   };
 
   # Niri
