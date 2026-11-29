@@ -33,7 +33,7 @@
     enable = true;
     settings = {
       # bigclock = true;
-      animation = "doom";
+      animation = "matrix";
     };
   };
 
