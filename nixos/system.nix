@@ -34,8 +34,8 @@
     # config reference: ly/res/config.lua
     settings = {
       # bigclock = true;
-      animation = "matrix";
-      session_log = "./local/state/ly/session.log";
+      animation = "colormix";
+      # session_log = "./local/state/ly/session.log";
       restart_key = "null";
       hide_borders = "true";
       corner_bottom_left = "";
