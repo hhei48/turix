@@ -44,7 +44,7 @@
       corner_top_right = "";
       colormix_col1 = "0xFF3DDC84";
       colormix_col2 = "0xFF87CEEB";
-      colormix_col2 = "0x20FFFFFF";
+      colormix_col3 = "0x20FFFFFF";
       clear_password = "true";
       blank_box = "false";
     };
