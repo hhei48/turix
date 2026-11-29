@@ -33,13 +33,16 @@
     enable = true;
     # config reference: github.com/fairyglade/ly/res/config.lua
     settings = {
-      animation = "colormix";
+      animation = "gameoflife";
       restart_key = "null";
       hide_borders = "true";
       corner_bottom_left = "";
       corner_bottom_right = "";
       corner_top_left = "shutdown,password";
       corner_top_right = "britdown,britup";
+      brightness_down_key = "F5";
+      brightness_up_key = "F6";
+      show_password_key = "F2";
       # :hs: can't find a good color combination
       # colormix_col1 = "0x00023E8A";
       # colormix_col2 = "0x000000FF";
