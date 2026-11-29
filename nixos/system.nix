@@ -31,22 +31,19 @@
   # Ly display manager
   services.displayManager.ly = {
     enable = true;
-    # config reference: ly/res/config.lua
+    # config reference: github.com/fairyglade/ly/res/config.lua
     settings = {
-      # bigclock = true;
       animation = "colormix";
-      # session_log = "./local/state/ly/session.log";
       restart_key = "null";
       hide_borders = "true";
       corner_bottom_left = "";
       corner_bottom_right = "";
       corner_top_left = "shutdown,password";
-      corner_top_right = "britdown,britup,clock";
-      colormix_col1 = "0xFF3DDC84";
-      colormix_col2 = "0xFF87CEEB";
-      colormix_col3 = "0x20FFFFFF";
+      corner_top_right = "britdown,britup";
+      colormix_col1 = "0xFF8CCFF0";
+      colormix_col2 = "0xFF7CCF00";
+      colormix_col3 = "0xFFFF6EA0";
       clear_password = "true";
-      # blank_box = "false";
     };
   };
 
