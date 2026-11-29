@@ -33,6 +33,7 @@
     enable = true;
     settings = {
       bigclock = true;
+      animation = "colormix";
     };
   };
 
@@ -51,14 +52,4 @@
     hostName = "earth";
     useDHCP = false; # Prevent conflict with network manager
   };
-
-  # Disable network power saving modes
-  # boot.kernelParams = [ "pcie_aspm=off" ];
-  # boot.extraModprobeConfig = ''
-  #   options iwlwifi power_save=0
-  #   options iwlmvm power_scheme=1
-  # '';
-  # services.udev.extraRules = ''
-  #   ACTION=="add", SUBSYSTEM=="pci", ATTR{class}=="0x028000", ATTR{power/control}="on"
-  # '';
 }
