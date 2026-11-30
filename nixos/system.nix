@@ -54,4 +54,11 @@
     useDHCP = false; # Prevent conflict with network manager
     firewall.enable = true;
   };
+
+  # Bluetooth
+  hardware.bluetooth = {
+    enable = true;
+    powerOnBoot = false;
+  };
+  services.blueman.enable = true;
 }

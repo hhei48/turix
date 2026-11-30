@@ -1,5 +1,10 @@
 position: top
 height: 32
+margin:
+  top: 0
+  bottom: -6
+  left: 12
+  right: 12
 start:
 - type: focused
   icon_size: 16
@@ -8,30 +13,25 @@ start:
     max_length: 32  
 - type: music
   format: '{artist} - {title}'
-  reverse_status_icon: true
+  # Need to wait for v19.2
+  # reverse_status_icon: true
   truncate:
     mode: end
     max_length: 32
 center:
 - type: clock
-  format: "%I:%M %h %d"
+  format: "%a %I:%M %h %d"
 end:
 - type: tray
-- type: notifications
 - type: sys_info
+  interval: 3
   format:
-  - '  {cpu_percent}% '
+  - '  {cpu_percent:.1}%'
+  - '{temp_c}°C'
+  - '󰖡  {load_average_1}'
   - '  {memory_percent}% '
-  interval:
-    cpu: 1
-- type: network_manager
-# - type: bluetooth
+  - '  {net_down#Mi} Mbps'
+- type: notifications
 - type: battery
   format: '󰁹 {percentage}%'
   show_icon: false
-hot_reload: true
-margin:
-  top: 0
-  bottom: -6
-  left: 16
-  right: 16
