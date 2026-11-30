@@ -5,7 +5,8 @@
   nixpkgs.config.allowUnfree = true;
 
   fonts.packages = with pkgs; [
-    inter
+    inter-nerdfont
+    nerd-fonts.jetbrains-mono
   ];
 
   # Packages

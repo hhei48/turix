@@ -3,18 +3,28 @@ height: 32
 start:
 - type: focused
   icon_size: 16
+  truncate:
+    mode: end
+    max_length: 32  
+- type: music
+  format: '{artist} - {title}'
+  truncate:
+    mode: end
+    max_length: 32
 center:
 - type: clock
+  format: "%I:%M %h %d"
 end:
 - type: tray
 - type: sys_info
   format:
-  - '{cpu_percent}% '
-  - '{memory_percent}% '
+  - '{cpu_percent}% C'
+  - '{memory_percent}% R'
   interval:
     cpu: 1
 - type: battery
-  format: '{percentage}% BAT'
+  format: '{state} {percentage}% {time_remaining}'
+  show_icon: false
 hot_reload: true
 margin:
   top: 0
