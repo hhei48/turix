@@ -14,6 +14,9 @@
   # For ironbar battery status
   services.upower.enable = true;
 
+  # Disable SSH
+  services.openssh.enable = false;
+
   # Themeing
   stylix = {
     # enable = true;

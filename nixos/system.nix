@@ -33,7 +33,8 @@
     enable = true;
     # config reference: github.com/fairyglade/ly/res/config.lua
     settings = {
-      animation = "matrix";
+      animation = "dur";
+      dur_file_path = "$CONFIG_DIRECTORY/ly/blackhole.dur";
       restart_key = "null";
       hide_borders = "true";
       corner_bottom_left = "";
@@ -41,14 +42,11 @@
       corner_top_left = "shutdown,password";
       corner_top_right = "britup,britdown";
       show_password_key = "F2";
-      # :hs: can't find a good color combination
-      # colormix_col1 = "0x00023E8A";
-      # colormix_col2 = "0x000000FF";
-      # colormix_col3 = "0x00FFFFFF";
       clear_password = "true";
     };
   };
 
+  # Podman
   virtualisation.podman = {
     enable = true;
     dockerCompat = true; # Creates a symlink from docker to podman
@@ -57,11 +55,9 @@
 
   # Networking
   networking = {
-    networkmanager = {
-      enable = true;
-      # wifi.powersave = false;
-    };
+    networkmanager.enable = true;
     hostName = "earth";
     useDHCP = false; # Prevent conflict with network manager
+    firewall.enable = true;
   };
 }

@@ -30,6 +30,9 @@
       "${config.home.homeDirectory}/turix/home/ironbar/config.yaml";
     "ironbar/style.css".source = config.lib.file.mkOutOfStoreSymlink
       "${config.home.homeDirectory}/turix/home/ironbar/style.css";
+    # Ly
+    "ly/blachole.dur".source = config.lib.file.mkOutOfStoreSymlink
+      "${config.home.homeDirectory}/turix/home/ly/blackhole.dur";
   };
 dconf.settings."org/gnome/desktop/interface".color-scheme = "prefer-dark";
 
