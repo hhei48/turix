@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
 
-git add . &> /dev/null
-treefmt &> /dev/null
+git add . &> ~/nix-rebuild.log
+treefmt &> ~/nix-rebuild.log
 
-sudo chown -R hei:777 ./.git > /dev/null
+sudo chown -R hei:777 ./.git > ~/nix-rebuild.log
 
 currentDate=$(date +"REB: %Y-%m-%d %H:%M:%S")
-git commit -m "$currentDate" > /dev/null
+git commit -m "$currentDate" > ~/nix-rebuild.log
 
 # -Q --no-build-output is broken
 nh os switch --hostname earth
