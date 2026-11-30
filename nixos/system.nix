@@ -33,7 +33,7 @@
     enable = true;
     # config reference: github.com/fairyglade/ly/res/config.lua
     settings = {
-      animation = "dur_file";
+      animation = "dur";
       dur_file_path = "$CONFIG_DIRECTORY/ly/blackhole.dur";
       restart_key = "null";
       hide_borders = "true";
