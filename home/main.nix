@@ -9,6 +9,7 @@
     ./vicinae/vicinae.nix
     ./1password.nix
     ./ssh.nix
+    ./swaync.nix
   ];
 
   # Symlinks configs
