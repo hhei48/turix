@@ -19,6 +19,7 @@
     fzf
     zoxide
     imagemagick
+    bluetui
     ffmpeg
     gitui
     systemctl-tui
