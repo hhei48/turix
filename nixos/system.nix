@@ -35,6 +35,7 @@
     settings = {
       animation = "dur_file";
       dur_file_path = "/home/hei/.config/ly/blackhole.dur";
+      full_color = "true";
       restart_key = "null";
       hide_borders = "true";
       corner_bottom_left = "";
