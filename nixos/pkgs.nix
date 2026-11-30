@@ -53,7 +53,6 @@
     swaybg
     ironbar
     bibata-cursors
-    upower
     wl-clipboard
     libnotify
     mako

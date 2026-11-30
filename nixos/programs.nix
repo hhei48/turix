@@ -1,18 +1,12 @@
 { inputs, config, pkgs, ... }:
 
 {
-  # Auto login from TTY
-  # services.getty = {
-  #   autologinUser = "hei";
-  #   autologinOnce = true;
-  # };
-  # # Autostart Niri from TTY1, only do it once
-  # environment.loginShellInit = ''
-  #   if [ "$(tty)" = "/dev/tty1" ] && [ ! -f "/dev/shm/niri-started" ]; then
-  #     touch "/dev/shm/niri-started"
-  #     exec niri-session
-  #   fi
-  # '';
+  # Podman
+  virtualisation.podman = {
+    enable = true;
+    dockerCompat = true; 
+    defaultNetwork.settings.dns_enabled = true; 
+  };
 
   # Btop, enable root owner to detect GPU
   security.wrappers.btop = {
