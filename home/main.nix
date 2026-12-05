@@ -11,6 +11,7 @@
     ./ssh.nix
     ./swaync.nix
     ./swayosd/swayosd.nix
+    ./ghostty.nix
   ];
 
   # Symlinks configs
