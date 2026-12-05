@@ -1,7 +1,7 @@
 { config, ... }: {
   xdg.configFile = {
     "niri/config.kdl".source =
-      config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/turix/home/de/main.kdl";
+      config.lib.file.mkOutOfStoreSymlink ./main.kdl;
     "niri/keys.kdl".source =
       config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/turix/home/de/keys.kdl";
     "niri/settings.kdl".source =
