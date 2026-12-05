@@ -1,6 +1,6 @@
 {
   services.swayosd = {
     enable = true;
-    topMargin = 0.2;
+    topMargin = 0.85;
   };
 }
