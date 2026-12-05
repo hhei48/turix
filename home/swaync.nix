@@ -3,8 +3,8 @@
     enable = true;
     style = ''
       .notification {
-        border-radius: 12px;
-        margin: 16px 8px;
+        border-radius: 16px;
+        margin: 12px 4px;
         padding: 8px 16px;
         border: solid;
         border-width: 2px;
