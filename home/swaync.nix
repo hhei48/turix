@@ -5,7 +5,7 @@
       .notification {
         border-radius: 12px;
         margin: 16px 8px;
-        padding: 0;
+        padding: 8px 16px;
         border: solid;
         border-width: 2px;
         border-color: #8CCFF0;
