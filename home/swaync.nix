@@ -11,7 +11,7 @@
         border-width: 2px;
         border-color: #8CCFF0;
       }
-    ''
+    '';
     # 對應 ~/.config/swaync/config.json
     settings = {
       positionX = "right";
