@@ -4,11 +4,11 @@
   # Import other files
   imports = [
     ./hardware.nix
-    ./misc.nix
+    ./settings/misc.nix
     ./pkgs.nix
-    ./programs.nix
-    ./shell.nix
-    ./system.nix
+    ./settings/programs.nix
+    ./settings/shell.nix
+    ./settings/system.nix
   ];
 
   # No no changing
