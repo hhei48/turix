@@ -3,10 +3,6 @@
 
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
-    # nix = {
-    #   url = "github:NixOS/nix/2.35.6";
-    #   inputs.nixpkgs.follows = "nixpkgs";
-    # };
     home-manager = {
       url= "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
