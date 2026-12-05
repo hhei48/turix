@@ -4,7 +4,7 @@
     style = ''
       .notification {
         border-radius: 16px;
-        margin: 2px -2px;
+        margin: 2px -4px;
         padding: 8px 16px;
         border: solid;
         border-width: 2px;
@@ -15,9 +15,9 @@
     settings = {
       positionX = "right";
       positionY = "top";
-      # control-center-margin-top = 10;
-      # control-center-margin-bottom = 10;
-      # control-center-margin-right = 10;
+      control-center-margin-top = 8;
+      control-center-margin-bottom = 8;
+      control-center-margin-right = 8;
       widgets = [
         "title"
         "dnd"
