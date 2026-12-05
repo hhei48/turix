@@ -1,18 +1,16 @@
 {
   services.swaync = {
     enable = true;
-
     style = ''
       .notification {
         border-radius: 12px;
-        margin: 6px 12px;
+        margin: 32px 64px;
         padding: 0;
         border: solid;
         border-width: 2px;
         border-color: #8CCFF0;
       }
     '';
-    # 對應 ~/.config/swaync/config.json
     settings = {
       positionX = "right";
       positionY = "top";
