@@ -59,7 +59,6 @@
     libnotify
     starship
     git
-    swayosd
     pciutils
     podman
     podman-compose

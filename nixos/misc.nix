@@ -17,6 +17,9 @@
   # Disable SSH
   services.openssh.enable = false;
 
+  # SwayOSD
+  services.swayosd.enable = true;
+
   # Themeing
   stylix = {
     # enable = true;
