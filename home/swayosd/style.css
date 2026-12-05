@@ -1,13 +1,9 @@
 window#osd {
   border-radius: 999px;
-  border: 2px;
-  border-color: #8CCFF0;
+  border: 2px solid #8CCFF0;
   background: @theme_bg_color;
-
 }
 
 window#osd #container {
-  #container {
     margin: 8px 16px;
-  }
 }
