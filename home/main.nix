@@ -12,13 +12,11 @@
     ./de/swaync.nix
     ./de/swayosd/swayosd.nix
     ./pkg/ghostty.nix
+    ./de/niri/niri.nix
   ];
 
   # Symlinks configs
   xdg.configFile = {
-    # Niri
-    "niri/config.kdl".source =
-      config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/turix/home/de/niri.kdl";
     # Wallpaper
     "wallpaper/wallpaper.jpg".source =
       config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/turix/home/de/wallpaper.jpg";
