@@ -1,6 +1,6 @@
 {
   programs.home-manager.enable = true;
-  
+
   imports = [
     ./aux/git.nix
     ./de/cursor.nix
