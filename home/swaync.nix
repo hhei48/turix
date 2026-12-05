@@ -15,9 +15,9 @@
     settings = {
       positionX = "right";
       positionY = "top";
-      control-center-margin-top = 8;
-      control-center-margin-bottom = 8;
-      control-center-margin-right = 8;
+      # control-center-margin-top = 8;
+      # control-center-margin-bottom = 8;
+      # control-center-margin-right = 8;
       widgets = [
         "title"
         "dnd"
