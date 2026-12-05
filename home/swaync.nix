@@ -4,8 +4,8 @@
     style = ''
       .notification {
         border-radius: 0px 16px 0px 16px;
-        margin: 6px 0px;
-        padding: 8px 16px;
+        margin: 10px 4px;
+        padding: 6px 12px;
         border: solid;
         border-width: 2px;
         border-color: #8CCFF0;
