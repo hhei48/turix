@@ -39,7 +39,9 @@
     "swayosd/style.css".source = config.lib.file.mkOutOfStoreSymlink
       "${config.home.homeDirectory}/turix/home/swayosd/style.css";
   };
-dconf.settings."org/gnome/desktop/interface".color-scheme = "prefer-dark";
+  
+  # Dark mode
+  dconf.settings."org/gnome/desktop/interface".color-scheme = "prefer-dark";
 
 
   programs.home-manager.enable = true;
