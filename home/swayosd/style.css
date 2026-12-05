@@ -5,7 +5,7 @@ window#osd {
   background: #{"@theme_bg_color"};
 
   #container {
-    margin: 16px;
+    margin: 8px 16px;
   }
 
   image,
