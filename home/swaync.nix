@@ -4,11 +4,12 @@
     style = ''
       .notification {
         border-radius: 16px;
-        margin: 4px 0px;
+        margin: 2px -2px;
         padding: 8px 16px;
         border: solid;
         border-width: 2px;
         border-color: #8CCFF0;
+        background-color: #282c34;
       }
     '';
     settings = {
