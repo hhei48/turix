@@ -1,6 +1,6 @@
 window#osd {
   border-radius: 999px;
-  border: 0.125rem;
+  border: 2px;
   border-color: #8CCFF0;
   background: #{"@theme_bg_color"};
 
