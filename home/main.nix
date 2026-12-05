@@ -10,6 +10,7 @@
     ./1password.nix
     ./ssh.nix
     ./swaync.nix
+    ./swayosd.nix
   ];
 
   # Symlinks configs
