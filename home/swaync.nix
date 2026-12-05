@@ -2,13 +2,13 @@
   services.swaync = {
     enable = true;
     style = ''
+      :root {
+        border-radius: 16px !important;
+        border: 2px solid #8CCFF0
+      }
       .notification {
-        border-radius: 16px;
         margin: 2px -4px;
         padding: 8px 16px;
-        border: solid;
-        border-width: 2px;
-        border-color: #8CCFF0;
         background-color: #282c34;
       }
     '';
