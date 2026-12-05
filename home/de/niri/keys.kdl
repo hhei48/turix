@@ -1,0 +1,99 @@
+binds {
+    Mod+Space repeat=false { toggle-overview; }
+    Mod+W repeat=false { close-window; }
+    Mod+Q { spawn "ghostty"; }
+    Mod+X { spawn-sh "vicinae toggle"; }
+    Mod+Delete { spawn-sh "systemctl poweroff"; }
+    Mod+Shift+Delete { spawn-sh "systemctl reboot"; }
+
+    Mod+Left  { focus-column-left; }
+    Mod+Right { focus-column-right; }
+    Mod+Down     { focus-window-or-workspace-down; }
+    Mod+Up     { focus-window-or-workspace-up; }
+
+    Mod+Shift+Left  { move-column-left; }
+    Mod+Shift+Right    { move-column-right; }
+    Mod+Shift+Down     { move-window-down-or-to-workspace-down; }
+    Mod+Shift+Up     { move-window-up-or-to-workspace-up; }
+
+    Mod+BracketLeft  { consume-or-expel-window-left; }
+    Mod+BracketRight { consume-or-expel-window-right; }
+
+    Mod+F { maximize-column; }
+    Mod+Ctrl+F { fullscreen-window; }
+    Mod+C { center-column; }
+
+    // Window size manipulation
+    Mod+Minus { set-column-width "-10%"; }
+    Mod+Equal { set-column-width "+10%"; }
+    Mod+Shift+Minus { set-window-height "-10%"; }
+    Mod+Shift+Equal { set-window-height "+10%"; }
+
+    // Floating windows
+    Mod+V       { toggle-window-floating; }
+    Mod+Shift+V { switch-focus-between-floating-and-tiling; }
+
+    // Screenshot
+    Print { screenshot; }
+    Ctrl+Print { screenshot-window; }
+
+    // Sound controls
+    XF86AudioMicMute     allow-when-locked=true { spawn-sh "wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle"; }
+    XF86AudioMute        allow-when-locked=true { spawn-sh "swayosd-client --output-volume mute-toggle"; }
+    XF86AudioRaiseVolume allow-when-locked=true { spawn-sh "swayosd-client --output-volume +1 --max-volume 120"; }
+    XF86AudioLowerVolume allow-when-locked=true { spawn-sh "swayosd-client --output-volume -1 --max-volume 120"; }
+
+    // Brightness controls
+    XF86MonBrightnessUp allow-when-locked=true { spawn "brightnessctl" "--class=backlight" "set" "+1%"; }
+    XF86MonBrightnessDown allow-when-locked=true { spawn "brightnessctl" "--class=backlight" "set" "1%-"; }
+
+    // Disable VM keybind inhibitors
+    Mod+Escape allow-inhibiting=false { toggle-keyboard-shortcuts-inhibit; }
+
+    // Quit niri
+    // Mod+Shift+M { quit; }
+}
+
+gestures {
+    hot-corners {
+        off
+    }
+}
+
+// Disable the shortcut popup
+hotkey-overlay {
+    skip-at-startup
+}
+
+input {
+    keyboard {
+        xkb {
+            layout "us"
+            options "caps:escape"
+        }
+    }
+
+    touchpad {
+        // Tap to click
+        tap
+        // Disable While Typing
+        dwt
+        natural-scroll
+        scroll-factor 0.5
+        disabled-on-external-mouse
+    }
+
+    mouse {
+        // off
+        // natural-scroll
+        // accel-speed 0.2
+        // accel-profile "flat"
+        // scroll-method "no-scroll"
+    }
+
+    // Hover to switch focus mouse position
+    warp-mouse-to-focus mode="center-xy"
+
+    // Hover to switch focus
+    focus-follows-mouse max-scroll-amount="100%"
+}

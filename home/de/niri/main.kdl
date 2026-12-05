@@ -1,0 +1,7 @@
+include "settings.kdl"
+include "style.kdl"
+include "keys.kdl"
+
+spawn-at-startup "1password" "--silent"
+spawn-at-startup "swaybg" "-i" "/home/hei/.config/wallpaper/wallpaper.jpg" "-m" "fill"
+spawn-at-startup "ironbar"
