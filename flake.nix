@@ -21,7 +21,6 @@
     nixpkgs,
     home-manager,
     vicinae,
-    stylix,
     ...
   }: {
     nixosConfigurations.earth = nixpkgs.lib.nixosSystem {
@@ -37,7 +36,6 @@
           home-manager.users.hei= import ./home/main.nix;
           home-manager.backupFileExtension = "backup";
         }
-        stylix.nixosModules.stylix
         vicinae.nixosModules.default
       ];
     };
