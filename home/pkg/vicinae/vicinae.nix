@@ -1,4 +1,5 @@
 {
+  config,
   vicinae,
   vicinae-extensions,
   ...
@@ -11,4 +12,7 @@
       autoStart = true;
     };
   };
+
+  xdg.configFile."vicinae/settings.json".source =
+    config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/turix/home/pkg/vicinae/settings.json";
 }
