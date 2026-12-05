@@ -4,7 +4,7 @@
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
     home-manager = {
-      url= "github:nix-community/home-manager";
+      url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     zen-browser.url = "github:0xc000022070/zen-browser-flake";
@@ -16,33 +16,35 @@
     # };
   };
 
- outputs = inputs@{
-    self,
-    nixpkgs,
-    home-manager,
-    vicinae,
-    ...
-  }: {
-    nixosConfigurations.earth = nixpkgs.lib.nixosSystem {
-      specialArgs = { inherit inputs; };
-      system = "x86_64-linux";
-      modules = [
-        ./nixos/main.nix
-        home-manager.nixosModules.home-manager
-        {
-          home-manager.useGlobalPkgs = true;
-          home-manager.useUserPackages = true;
-          home-manager.extraSpecialArgs = { inherit inputs; }; # Access to inputs in home manager
-          home-manager.users.hei= import ./home/main.nix;
-          home-manager.backupFileExtension = "backup";
-        }
-        vicinae.nixosModules.default
-      ];
+  outputs =
+    inputs@{
+      self,
+      nixpkgs,
+      home-manager,
+      vicinae,
+      ...
+    }:
+    {
+      nixosConfigurations.earth = nixpkgs.lib.nixosSystem {
+        specialArgs = { inherit inputs; };
+        system = "x86_64-linux";
+        modules = [
+          ./nixos/main.nix
+          home-manager.nixosModules.home-manager
+          {
+            home-manager.useGlobalPkgs = true;
+            home-manager.useUserPackages = true;
+            home-manager.extraSpecialArgs = { inherit inputs; }; # Access to inputs in home manager
+            home-manager.users.hei = import ./home/main.nix;
+            home-manager.backupFileExtension = "backup";
+          }
+          vicinae.nixosModules.default
+        ];
+      };
+      homeConfigurations."..." = home-manager.lib.homeManagerConfiguration {
+        modules = [
+          vicinae.homeManagerModules.default
+        ];
+      };
     };
-    homeConfigurations."..." = home-manager.lib.homeManagerConfiguration {
-      modules = [
-        vicinae.homeManagerModules.default
-      ];
-    };
-  };
 }

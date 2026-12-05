@@ -1,7 +1,8 @@
 {
   pkgs,
   ...
-}:{
+}:
+{
   home.pointerCursor = {
     enable = true;
     gtk.enable = true;
@@ -22,7 +23,7 @@
     };
     gtk4.extraConfig = {
       Settings = ''
-      gtk-cursor-theme-name=Bibata-Modern-Ice
+        gtk-cursor-theme-name=Bibata-Modern-Ice
       '';
     };
   };

@@ -1,4 +1,9 @@
-{ inputs, config, pkgs, ... }:
+{
+  inputs,
+  config,
+  pkgs,
+  ...
+}:
 {
   nix = {
     package = pkgs.nixVersions.latest;
@@ -23,7 +28,11 @@
   users.users."hei" = {
     isNormalUser = true;
     description = "hei";
-    extraGroups = [ "networkmanager" "wheel" "podman" ];
+    extraGroups = [
+      "networkmanager"
+      "wheel"
+      "podman"
+    ];
     # Set the password with passwd
   };
 }

@@ -1,11 +1,16 @@
-{ inputs, config, pkgs, ... }:
+{
+  inputs,
+  config,
+  pkgs,
+  ...
+}:
 
 {
   # Podman
   virtualisation.podman = {
     enable = true;
-    dockerCompat = true; 
-    defaultNetwork.settings.dns_enabled = true; 
+    dockerCompat = true;
+    defaultNetwork.settings.dns_enabled = true;
   };
 
   # Btop, enable root owner to detect GPU
