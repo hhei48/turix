@@ -5,6 +5,7 @@
     enableFishIntegration = true;
     settings = {
       gtk-titlebar = false;
+      window-decoration = "none";
     };
   };
 }
