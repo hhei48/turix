@@ -17,13 +17,6 @@
   # Disable SSH
   services.openssh.enable = false;
 
-  # Themeing
-  stylix = {
-    # enable = true;
-    polarity = "dark";
-    base16Scheme = "${pkgs.base16-schemes}/share/themes/onedark.yaml";
-  };
-
   # DConf
   programs.dconf.enable = true;
 
