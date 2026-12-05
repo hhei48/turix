@@ -54,6 +54,13 @@ output "eDP-1" {
     // Monitor orientation
     transform "normal"
     // Montior position offset
+    position x=0 y=1080
+}
+
+output "DP-2" {
+    mode "1920x1080@144.00"
+    scale 1
+    transform "normal"
     position x=0 y=0
 }
 

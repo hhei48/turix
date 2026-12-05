@@ -33,17 +33,17 @@
     eza
     broot
     rclone
+    distrobox
     # Apps
     ghostty
     zed-editor
     proton-vpn
     kicad
     freecad
-    distrobox
-    glade
+    cambalache
     obsidian
-    activitywatch
-    osu-lazer
+    # activitywatch
+    osu-lazer-bin
     obs-studio
     chromium
     nautilus
