@@ -34,4 +34,23 @@
     enable = true;
     polkitPolicyOwners = [ "hei" ];
   };
+
+  # Ly display manager
+  services.displayManager.ly = {
+    enable = true;
+    # config reference: github.com/fairyglade/ly/res/config.lua
+    settings = {
+      animation = "dur_file";
+      dur_file_path = "/home/hei/.config/ly/blackhole.dur";
+      full_color = "true";
+      restart_key = "null";
+      hide_borders = "true";
+      corner_bottom_left = "";
+      corner_bottom_right = "";
+      corner_top_left = "shutdown,password";
+      corner_top_right = "britup,britdown";
+      show_password_key = "F2";
+      clear_password = "true";
+    };
+  };
 }

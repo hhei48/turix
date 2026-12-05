@@ -20,12 +20,17 @@
   # DConf
   programs.dconf.enable = true;
 
-  # Keyring
-  # services.gnome.gnome-keyring.enable = true;
-  # services.dbus.packages = with pkgs; [
-  #   gnome-keyring
-  #   gcr_4
-  # ];
-  # security.pam.services.login.enableGnomeKeyring = true;
-  #
+  # Networking
+  networking = {
+    networkmanager.enable = true;
+    hostName = "earth";
+    useDHCP = false; # Prevent conflict with network manager
+    firewall.enable = true;
+  };
+
+  # Bluetooth
+  hardware.bluetooth = {
+    enable = true;
+    powerOnBoot = false;
+  };
 }

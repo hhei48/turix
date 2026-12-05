@@ -4,6 +4,7 @@
   # Software
   nixpkgs.config.allowUnfree = true;
 
+  # Fonts
   fonts.packages = with pkgs; [
     inter-nerdfont
     nerd-fonts.jetbrains-mono
@@ -27,6 +28,7 @@
     fastfetch
     gdu
     nvtopPackages.intel
+    nixfmt-tree
     yt-dlp
     bat
     inputs.umpire.packages.${pkgs.stdenv.hostPlatform.system}.default
