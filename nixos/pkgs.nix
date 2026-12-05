@@ -54,6 +54,7 @@
     gcc
     swaybg
     ironbar
+    swayosd
     bibata-cursors
     wl-clipboard
     libnotify
