@@ -10,7 +10,7 @@
     ./1password.nix
     ./ssh.nix
     ./swaync.nix
-    ./swayosd.nix
+    ./swayosd/swayosd.nix
   ];
 
   # Symlinks configs
@@ -35,6 +35,9 @@
     # Ly
     "ly/blackhole.dur".source = config.lib.file.mkOutOfStoreSymlink
       "${config.home.homeDirectory}/turix/home/ly/blackhole.dur";
+    # SwayOSD
+    "swayosd/style.css".source = config.lib.file.mkOutOfStoreSymlink
+      "${config.home.homeDirectory}/turix/home/swayosd/style.css";
   };
 dconf.settings."org/gnome/desktop/interface".color-scheme = "prefer-dark";
 
