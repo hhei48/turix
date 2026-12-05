@@ -17,3 +17,7 @@ nix-store --optimise
 ```bash
 treefmt
 ```
+## Check package directory
+```
+nix path-info nixpkgs#PACKAGE
+```
