@@ -4,7 +4,7 @@
     style = ''
       .notification {
         border-radius: 16px;
-        margin: 12px 4px;
+        margin: 4px 0px;
         padding: 8px 16px;
         border: solid;
         border-width: 2px;
