@@ -13,7 +13,7 @@
     ./pkg/ghostty.nix
     ./de/niri/niri.nix
     ./de/wallpaper/wallpaper.nix
-    ./pkg/starship.nix
+    ./pkg/starship/starship.nix
     ./de/ironbar/ironbar.nix
     ./de/ly/ly.nix
   ];
