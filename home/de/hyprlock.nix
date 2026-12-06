@@ -16,9 +16,6 @@
           bezier = linear, 1, 1, 0, 0
           animation = fade, 1, 8, easeInOut
       }
-      			background {
-      				color = rgba(000000FF)
-      			}
 
 
       			input-field {
