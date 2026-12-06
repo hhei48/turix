@@ -13,22 +13,22 @@
     ];
   };
 
+  # Silent boot
   boot = {
-    # Silent boot
     consoleLogLevel = 3;
     kernelParams = [
       "quiet"
       "rd.udev.log_level=3"
       "rd.systemd.show_status=auto"
     ];
-
-    # Hide linux boot manager unless key press
-    loader.timeout = 0;
   };
 
-  # Use the systemd-boot EFI boot loader.
-  boot.loader.systemd-boot.enable = true;
-  boot.loader.efi.canTouchEfiVariables = true;
+  # systemd bootloader
+  boot.loader = {
+    timeout = 0; # Hide unless key press
+    systemd-boot.enable = true;
+    efi.canTouchEfiVariables = true;
+  };
 
   # Linux kernel version
   boot.kernelPackages = pkgs.linuxPackages_latest;
