@@ -12,7 +12,7 @@
       			    no_fade_in = false
       			    grace = 0
       			    disable_loading_bar = false
-      			    immediate_render = true
+      			    immediate_render = false
       			}
 
       			input-field {
@@ -26,7 +26,7 @@
       			    inner_color = rgba(282C34FF)
       			    check_color = rgba(00FF00FF)
       			    failed_color = rgba(FF0000FF)
-      			    font_color = rgb(FFFFFFFF)
+      			    font_color = rgb(000000FF)
       			    fade_on_empty = false
       			    font_family = Inter Nerd Font Display
       			    placeholder_text = <i><span foreground="##ffffff99"></span></i>
