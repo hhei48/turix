@@ -17,9 +17,7 @@
           animation = fade, 1, 8, easeInOut
       }
       			background {
-      				monitor =
       				path = /home/hei/.config/wallpaper/wallpaper.jpg
-      				blur_passes = 2
       			}
 
 
