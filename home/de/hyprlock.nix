@@ -14,7 +14,7 @@
           bezier = easeOut, 0.33, 1, 0.68, 1
           bezier = easeInOut, 0.65, 0, 0.35, 1
           bezier = linear, 1, 1, 0, 0
-          animation = fade, 1, 16, easeInOut
+          animation = fade, 1, 8, easeInOut
       }
       			background {
       				monitor =
