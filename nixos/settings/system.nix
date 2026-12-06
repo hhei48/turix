@@ -16,7 +16,7 @@
   boot = {
     plymouth = {
       enable = true;
-      theme = "solar";
+      theme = "text";
     };
     # Enable "Silent boot"
     consoleLogLevel = 3;
