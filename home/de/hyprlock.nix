@@ -2,6 +2,18 @@
   programs.hyprlock = {
     enable = true;
     extraConfig = ''
+      general{
+        compositor_fade = true
+        hide_cursor = true
+        immediate_render = true
+      }
+
+      animations {
+          enabled = true
+          bezier = linear, 1, 1, 0, 0
+          animation = fadeIn, 1, 5, linear
+          animation = fadeOut, 1, 5, linear
+      }
       			background {
       				monitor =
       				path = /home/hei/.config/wallpaper/wallpaper.jpg
