@@ -12,8 +12,9 @@
           enabled = true
           bezier = easeIn, 0.32, 0, 0.67, 0
           bezier = easeOut, 0.33, 1, 0.68, 1
-          animation = fadeIn, 1, 5, easeOut
-          animation = fadeOut, 1, 5, easeOut
+          bezier = easeInOut, 0.65, 0, 0.35, 1
+          animation = fadeIn, 1, 5, easeInOut
+          animation = fadeOut, 1, 5, easeInOut
       }
       			background {
       				monitor =
