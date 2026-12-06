@@ -16,12 +16,14 @@
           bezier = linear, 1, 1, 0, 0
           animation = fade, 1, 8, easeInOut
       }
+      			background {
+      				color = rgba(000000FF)
+      			}
 
 
       			input-field {
       			    monitor =
       			    size = 330, 60
-      			    outline_thickness = 2
       			    dots_size = 0.2
       			    dots_spacing = 0.3
       			    dots_center = true
