@@ -30,8 +30,8 @@
       		    font_color = rgba(FFFFFFFF)
       		    fade_on_empty = false
       		    font_family = Inter Nerd Font Display
-      		    placeholder_text = <i><span foreground="##ffffff99"></span></i>
-      		    fail_text = <i><b>WRONG PASSWORD</b></i>
+      		    placeholder_text = 
+      		    fail_text = <b>WRONG PASSWORD</b>
       			}
       		'';
   };
