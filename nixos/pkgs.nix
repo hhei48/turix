@@ -13,6 +13,7 @@
   fonts.packages = with pkgs; [
     inter-nerdfont
     nerd-fonts.jetbrains-mono
+    nerd-fonts.tinos
   ];
 
   # Packages
@@ -24,7 +25,6 @@
     yazi
     fzf
     zoxide
-    imagemagick
     bluetui
     ffmpeg
     gitui
@@ -49,7 +49,6 @@
     freecad
     cambalache
     obsidian
-    # activitywatch
     osu-lazer-bin
     obs-studio
     chromium
@@ -70,5 +69,6 @@
     pciutils
     podman
     podman-compose
+    adwaita-icon-theme
   ];
 }

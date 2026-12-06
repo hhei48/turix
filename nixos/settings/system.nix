@@ -35,4 +35,11 @@
     ];
     # Set the password with passwd
   };
+
+  # ZRam
+  zramSwap = {
+    enable = true;
+    algorithm = "zstd";
+    memoryPercent = 26;
+  };
 }
