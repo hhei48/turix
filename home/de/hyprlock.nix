@@ -26,8 +26,7 @@
       			    inner_color = rgba(282C34FF)
       			    check_color = rgba(00FF00FF)
       			    failed_color = rgba(FF0000FF)
-      			    dots_color = rgba(FFFFFFFF)
-      			    font_color = rgb(FFFFFFFF)
+      			    font_color = rgba(FFFFFFFF)
       			    fade_on_empty = false
       			    font_family = Inter Nerd Font Display
       			    placeholder_text = <i><span foreground="##ffffff99"></span></i>
