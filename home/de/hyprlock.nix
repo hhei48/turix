@@ -31,7 +31,7 @@
       		    fade_on_empty = false
       		    font_family = Inter Nerd Font Display
       		    placeholder_text = <i><span foreground="##ffffff99"></span></i>
-      		    hide_input = true
+      		    fail_text = <i>WRONG PASSWORD</i>
       			}
       		'';
   };
