@@ -62,6 +62,7 @@
     ironbar
     swayosd
     bibata-cursors
+    hyprlock
     wl-clipboard
     libnotify
     starship
