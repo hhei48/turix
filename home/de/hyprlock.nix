@@ -8,12 +8,6 @@
       				blur_passes = 2
       			}
 
-      			general {
-      			    no_fade_in = false
-      			    grace = 0
-      			    disable_loading_bar = false
-      			    immediate_render = false
-      			}
 
       			input-field {
       			    monitor =
