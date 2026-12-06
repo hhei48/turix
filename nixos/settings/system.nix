@@ -14,10 +14,6 @@
   };
 
   boot = {
-    plymouth = {
-      enable = true;
-      theme = "glow";
-    };
     # Enable "Silent boot"
     consoleLogLevel = 3;
     kernelParams = [
