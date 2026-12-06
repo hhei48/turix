@@ -5,6 +5,7 @@ binds {
     Mod+X { spawn-sh "vicinae toggle"; }
     Mod+Delete { spawn-sh "systemctl poweroff"; }
     Mod+Shift+Delete { spawn-sh "systemctl reboot"; }
+    Mod+L { spawn "hyprlock"; }
 
     Mod+Left  { focus-column-left; }
     Mod+Right { focus-column-right; }
