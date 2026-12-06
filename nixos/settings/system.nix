@@ -42,4 +42,12 @@
     algorithm = "zstd";
     memoryPercent = 26;
   };
+
+  # No sleep, No hibernate
+  systemd.sleep.settings.Sleep = {
+    AllowHibernation = "no";
+    AllowHybridSleep = "no";
+    AllowSuspend = "no";
+    AllowSuspendThenHibernate = "no";
+  };
 }
