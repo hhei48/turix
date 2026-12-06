@@ -10,6 +10,7 @@
     ./aux/ssh.nix
     ./de/swaync.nix
     ./de/swayosd/swayosd.nix
+    ./de/hyprlock.nix
     ./pkg/ghostty.nix
     ./de/niri/niri.nix
     ./de/wallpaper/wallpaper.nix
