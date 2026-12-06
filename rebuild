@@ -1,14 +1,13 @@
 #!/usr/bin/env bash
 
-git add .
 treefmt
+git add .
 
 sudo chown -R hei:777 ./.git
 
-currentDate=$(date +"REB: %Y-%m-%d %H:%M:%S")
+currentDate=$(date +"Reb: %H:%M:%S %d-%m-%Y")
 git commit -m "$currentDate"
 
-# -Q --no-build-output is broken
 nh os switch --hostname earth
 # sudo nixos-rebuild switch --flake ./hosts/$machine_type#$machine_type --install-bootloader
 

@@ -1,11 +1,12 @@
 {
   programs.hyprlock = {
     enable = true;
+    # https://wiki.hypr.land/hypr-ecosystem/user/hyprlock/
     extraConfig = ''
       general{
         compositor_fade = true
         hide_cursor = true
-        immediate_render = true
+        immediate_render = flase
       }
 
       animations {
