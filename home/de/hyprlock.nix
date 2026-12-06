@@ -17,7 +17,7 @@
           animation = fade, 1, 8, easeInOut
       }
       			background {
-      				path = /home/hei/.config/wallpaper/wallpaper.jpg
+      				color = rgba(000000FF)
       			}
 
 
