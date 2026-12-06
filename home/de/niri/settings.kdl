@@ -16,3 +16,7 @@ output "DP-2" {
     transform "normal"
     position x=0 y=0
 }
+
+switch-events {
+    lid-close { spawn "hyprlock"; }
+}
