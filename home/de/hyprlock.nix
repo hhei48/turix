@@ -10,9 +10,10 @@
 
       animations {
           enabled = true
-          # bezier = linear, 1, 1, 0, 0
-          animation = fadeIn, 1, 5
-          animation = fadeOut, 1, 5
+          bezier = easeIn, 0.32, 0, 0.67, 0
+          bezier = easeOut, 0.33, 1, 0.68, 1
+          animation = fadeIn, 1, 5, easeIn
+          animation = fadeOut, 1, 5, easeOut
       }
       			background {
       				monitor =
