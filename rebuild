@@ -5,7 +5,7 @@ git add .
 
 sudo chown -R hei:777 ./.git
 
-currentDate=$(date +"Reb: %H:%M:%S %d-%m-%Y")
+currentDate=$(date +"feat: %H:%M:%S %d-%m-%Y")
 git commit -m "$currentDate"
 
 nh os switch --hostname earth

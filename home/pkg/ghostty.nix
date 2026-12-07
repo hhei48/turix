@@ -6,6 +6,7 @@
     settings = {
       gtk-titlebar = false;
       window-decoration = "none";
+      confirm-close-surface = false;
     };
   };
 }
