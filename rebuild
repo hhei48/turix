@@ -9,6 +9,5 @@ currentDate=$(date +"Reb: %H:%M:%S %d-%m-%Y")
 git commit -m "$currentDate"
 
 nh os switch --hostname earth
-# sudo nixos-rebuild switch --flake ./hosts/$machine_type#$machine_type --install-bootloader
 
 notify-send "NixOS finished rebuilding!"
