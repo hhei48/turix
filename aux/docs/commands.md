@@ -3,9 +3,9 @@
 nix flake update <NAME>
 ```
 
-### Garbage collection
+### Garbage collection (only keep 1 generation)
 ```bash
-nh clean all --keep 3
+nh clean all
 ```
 
 ## Nix store optimization
@@ -17,7 +17,8 @@ nix-store --optimise
 ```bash
 treefmt
 ```
+
 ## Check package directory
-```
+```sh
 nix path-info nixpkgs#PACKAGE
 ```
