@@ -69,7 +69,7 @@
     baobab # GNOME's gdu
     resources
     gradia
-    kasana
+    kasasa
     sniffnet
     # Auxilary
     brightnessctl
