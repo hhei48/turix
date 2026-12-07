@@ -13,6 +13,7 @@
     ./de/swayosd/swayosd.nix
     ./de/hyprlock.nix
     ./pkg/ghostty.nix
+    ./de/btop/btop.nix
     ./de/niri/niri.nix
     ./de/wallpaper/wallpaper.nix
     ./pkg/starship/starship.nix
