@@ -41,7 +41,6 @@
     broot
     rclone
     distrobox
-    antigravity-cli
     # Apps
     ghostty
     zed-editor

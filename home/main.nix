@@ -3,22 +3,24 @@
 
   imports = [
     ./aux/git.nix
-    ./de/cursor.nix
-    ./de/theme.nix
-    ./pkg/helix/helix.nix
-    ./pkg/vicinae/vicinae.nix
-    ./pkg/1password.nix
     ./aux/ssh.nix
-    ./de/swaync.nix
-    ./de/swayosd/swayosd.nix
+
+    ./de/cursor.nix
     ./de/hyprlock.nix
-    ./pkg/ghostty.nix
-    ./pkg/btop/btop.nix
-    ./de/niri/niri.nix
-    ./de/wallpaper/wallpaper.nix
-    ./pkg/starship/starship.nix
     ./de/ironbar/ironbar.nix
     ./de/ly/ly.nix
+    ./de/niri/niri.nix
+    ./de/swaync.nix
+    ./de/swayosd/swayosd.nix
+    ./de/theme.nix
+    ./de/wallpaper/wallpaper.nix
+
+    ./pkg/1password.nix
+    ./pkg/btop/btop.nix
+    ./pkg/ghostty.nix
+    ./pkg/helix/helix.nix
+    ./pkg/starship/starship.nix
+    ./pkg/vicinae/vicinae.nix
   ];
 
   home = {
