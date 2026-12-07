@@ -94,7 +94,7 @@ I'm also swapping out a lot of my apps and utils:
 - Hyprland -> Niri
 - VSCode -> Helix + Zed
 - Kitty -> Ghostty
-- DankMaterialShell -> none (Vicinae for launching + a custom Quickshell setup, hopefully)
+- DankMaterialShell -> Vicinae + Ironbar + SwayNC + ..., aiming for being minimal
 - More TUI apps -> broot, yazi, gitui
 
 I'll keep writing once I've migrated everything to my new NixOS system.
