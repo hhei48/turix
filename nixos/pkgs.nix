@@ -41,6 +41,7 @@
     broot
     rclone
     distrobox
+    antigravity-cli
     # Apps
     ghostty
     zed-editor
@@ -56,6 +57,20 @@
     nautilus
     localsend
     inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.beta
+    celluloid
+    antigravity-hub
+    opencode-desktop
+    onlyoffice-desktopeditors
+    evince
+    junction
+    gnome-font-viewer
+    gnome-clocks
+    gnome-calculator
+    baobab # GNOME's gdu
+    resources
+    gradia
+    kasana
+    sniffnet
     # Auxilary
     brightnessctl
     gcc
