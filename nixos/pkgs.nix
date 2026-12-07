@@ -62,9 +62,7 @@
     onlyoffice-desktopeditors
     evince
     junction
-    gnome-font-viewer
     gnome-clocks
-    gnome-calculator
     baobab # GNOME's gdu
     resources
     gradia

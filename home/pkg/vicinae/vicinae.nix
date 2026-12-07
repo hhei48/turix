@@ -1,7 +1,6 @@
 {
   config,
   vicinae,
-  vicinae-extensions,
   ...
 }:
 {
@@ -14,5 +13,5 @@
   };
 
   xdg.configFile."vicinae/settings.json".source =
-    config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/turix/home/pkg/vicinae/settings.json";
+    config.lib.file.mkOutOfStoreSymlink "${confi.home.homeDirectory}/turix/home/pkg/vicinae/settings.json";
 }
