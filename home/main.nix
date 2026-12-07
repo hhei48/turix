@@ -5,6 +5,7 @@
     ./aux/git.nix
     ./de/cursor.nix
     ./de/theme.nix
+    ./pkg/helix/helix.nix
     ./pkg/vicinae/vicinae.nix
     ./pkg/1password.nix
     ./aux/ssh.nix

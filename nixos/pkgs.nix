@@ -50,6 +50,7 @@
     cambalache
     obsidian
     osu-lazer-bin
+    gitte
     obs-studio
     chromium
     nautilus
