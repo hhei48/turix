@@ -1,6 +1,9 @@
 {
   programs.home-manager.enable = true;
 
+  # Force reactivcation
+  # sudo systemctl restart home-manager-hei.service
+
   imports = [
     ./aux/git.nix
     ./aux/ssh.nix

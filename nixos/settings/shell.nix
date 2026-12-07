@@ -34,6 +34,10 @@
       cat = "bat";
       ls = "eza -l --git --hyperlink --header";
       ff = "fastfetch";
+      fucking = "sudo";
+      ga = "git add .";
+      gc = "git commit -m";
+      gp = "git push origin -u";
     };
   };
 }
