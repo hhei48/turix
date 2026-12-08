@@ -28,8 +28,13 @@
   # Plymouth
   boot.plymouth = {
     enable = true;
-    theme = "glow";
+    theme = "pixel";
     logo = ../../home/aux/plymouth.png;
+    themePackages = with pkgs; [
+      (adil090x-plymouth-themes.override {
+        selected_themes = [ "pixel" ];
+      })
+    ];
   };
 
   # systemd bootloader
