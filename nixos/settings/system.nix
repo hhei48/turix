@@ -19,6 +19,7 @@
     kernelParams = [
       "quiet"
       "splash"
+      "plymouth.use-simpledrm"
       "rd.udev.log_level=3"
       "boot.shell_on_fail"
       "rd.systemd.show_status=auto"
@@ -30,11 +31,6 @@
     enable = true;
     theme = "pixels";
     logo = ../../home/aux/plymouth.png;
-    # themePackages = with pkgs; [
-    #   (adil090x-plymouth-themes.override {
-    #     selected_themes = [ "pixel" ];
-    #   })
-    # ];
     themePackages = with pkgs; [
       (adi1090x-plymouth-themes.override {
         selected_themes = [ "pixels" ];
