@@ -30,8 +30,13 @@
     enable = true;
     theme = "pixel";
     logo = ../../home/aux/plymouth.png;
+    # themePackages = with pkgs; [
+    #   (adil090x-plymouth-themes.override {
+    #     selected_themes = [ "pixel" ];
+    #   })
+    # ];
     themePackages = with pkgs; [
-      (adil090x-plymouth-themes.override {
+      (adi1090x-plymouth-themes.override {
         selected_themes = [ "pixel" ];
       })
     ];
