@@ -1,9 +1,7 @@
 # ❄️ Turix
 My NixOS configuration, ~95% reproducibility by ricing declaratively with Nix, with the rest synced via cloud accounts.
 
-> Currently remaking my entire NixOS config from scratch.
-
-![Setup demo](aux/img/2026-04-13.webp)
+![Setup demo](aux/img/2026-12-08.webp)
 
 # Story time!
 *~1300 words, ~6 minute read*
@@ -84,20 +82,22 @@ Until then, NixOS.
 > *P.S. I also use GrapheneOS for security and privacy*
 > *P.S. I am also a PC hardware nerd*
 
-## You know what, I am back on NixOS (Nov 2026)
+## 5 months later, I'm back on NixOS!
 Fedora + GNOME is lowkey pretty bloated compared to what I'm used to. The bugs on NixOS are still annoying, but they're livable, and tools like Distrobox handle coding-side compatibility anyway, so there was no point in switching to Fedora just for compatibility and ease of use. Plus, with NixOS I get to declaratively rice my system, see my entire system in a bunch of text files, and have it all reproducible when my computer is cooked.
 
-I am currently remaking my NixOS config from scratch so I can actually understand what each line of my config does, eliminate bloat, and hopefully debug faster when I encounter bugs.
+I am remaking my entire NixOS configuration from scratch to gain a better understand of what each line of config does. I want to optimize my config, eliminate bloat, debug faster, and harden NixOS. 
 
 I'm also swapping out a lot of my apps and utils:
-
 - Hyprland -> Niri
-- VSCode -> Helix + Zed
+- VSCode -> Helix + Zed + Yazi + Broot + gitte + Distrox
 - Kitty -> Ghostty
 - DankMaterialShell -> Vicinae + Ironbar + SwayNC + ..., aiming for being minimal
-- More TUI apps -> broot, yazi, gitui
+- GDM + Nothing -> ly + plymouth + LUKS
+- Kilo -> OpenCode (Kilo) + AGY
+- More...
 
-I'll keep writing once I've migrated everything to my new NixOS system.
+My NixOS config is always a work in progress because theres always something new to try and improve. Here is the latest screenshot I have:
+![](aux/img/2026-12-08.webp)
 
 > [!IMPORTANT]
-> 😄 Happy 🐧 Linuxing!!!
+> Thanks for reading! 😄 Happy 🐧 Linuxing!!!
