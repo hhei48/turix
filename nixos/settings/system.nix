@@ -27,6 +27,7 @@
 
   boot.plymouth = {
     enable = true;
+    logo = "${config.home.homeDirectory}/.config/plymouth/black.png";
   };
 
   # systemd bootloader
