@@ -23,7 +23,7 @@
 
   # Nix Helper
   programs.nh = {
-    # enable = true;
+    enable = true;
     flake = "/home/hei/turix";
     # nh clean all
     # Only 1 previous configuration remains
