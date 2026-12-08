@@ -28,6 +28,7 @@
     # nh clean all
     # Only 1 previous configuration remains
     clean.enable = true;
+    clean.extraArgs = "-keep 7";
   };
 
   # Niri

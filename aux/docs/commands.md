@@ -22,3 +22,7 @@ treefmt
 ```sh
 nix path-info nixpkgs#PACKAGE
 ```
+## Check boot stuff
+```sh
+sudo bootctl status 
+```
