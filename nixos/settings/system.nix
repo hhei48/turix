@@ -28,7 +28,7 @@
   # Plymouth
   boot.plymouth = {
     enable = true;
-    theme = "pixel";
+    theme = "pixels";
     logo = ../../home/aux/plymouth.png;
     # themePackages = with pkgs; [
     #   (adil090x-plymouth-themes.override {
