@@ -16,10 +16,13 @@
   # Silent boot
   boot = {
     consoleLogLevel = 3;
+    initrd.kernelModules = [ "i915" ];
+    initrd.availableKernelModules = [ "i915" ];
     kernelParams = [
       "quiet"
       "splash"
-      "plymouth.use-simpledrm"
+      "i915.fastboot=1"
+      "plymouth.use-simpledrm=1"
       "rd.udev.log_level=3"
       "boot.shell_on_fail"
       "rd.systemd.show_status=auto"
