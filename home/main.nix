@@ -30,5 +30,6 @@
     stateVersion = "26.05";
     username = "hei";
     homeDirectory = "/home/hei";
+    backupFileExtension = ".backup"
   };
 }
