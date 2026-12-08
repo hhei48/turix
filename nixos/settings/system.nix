@@ -25,8 +25,10 @@
     ];
   };
 
+  # Plymouth
   boot.plymouth = {
     enable = true;
+    theme = "glow";
     logo = ../../home/aux/plymouth.png;
   };
 
