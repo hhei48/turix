@@ -16,8 +16,6 @@
   # Silent boot
   boot = {
     consoleLogLevel = 3;
-    initrd.verbose = false;
-    initrd.systemd.enable = false;
     kernelParams = [
       "quiet"
       "splash"
