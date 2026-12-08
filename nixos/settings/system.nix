@@ -16,11 +16,19 @@
   # Silent boot
   boot = {
     consoleLogLevel = 3;
+    initrd.verbose = false;
+    initrd.systemd.enable = false;
     kernelParams = [
       "quiet"
+      "splash"
       "rd.udev.log_level=3"
+      "boot.shell_on_fail"
       "rd.systemd.show_status=auto"
     ];
+  };
+
+  plymouth = {
+    enable = true;
   };
 
   # systemd bootloader
