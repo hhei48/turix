@@ -75,6 +75,8 @@
     ironbar
     swayosd
     bibata-cursors
+    zed-wakatime-ls
+    wakatime-cli
     hyprlock
     wl-clipboard
     libnotify
