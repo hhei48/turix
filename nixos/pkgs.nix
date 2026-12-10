@@ -89,6 +89,9 @@
       nerd-fonts.jetbrains-mono
       nerd-fonts.tinos
       whatsapp-emoji-font
+      # noto-fonts-cjk-sans
+      lxgw-wenkai-tc
+      lxgw-wenkai
     ];
     fontconfig = {
       defaultFonts = {
