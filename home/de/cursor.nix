@@ -26,5 +26,14 @@
         gtk-cursor-theme-name=Bibata-Modern-Ice
       '';
     };
+    gtk4.extraCss = ''
+      * {
+        font-family: "Inter", sans-serif;
+      }
+    '';
+    font = {
+      name = "Inter Nerd Font";
+      size = 12;
+    };
   };
 }
