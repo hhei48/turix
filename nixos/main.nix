@@ -11,6 +11,7 @@
     ./hardware.nix
     ./settings/misc.nix
     ./pkgs/dev.nix
+    ./pkgs/fonts.nix
     ./pkgs/pkgs.nix
     ./settings/programs.nix
     ./settings/shell.nix
