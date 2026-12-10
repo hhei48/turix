@@ -9,11 +9,6 @@
   # Software
   nixpkgs.config.allowUnfree = true;
 
-  # Fonts
-
-  fonts.packages = with pkgs; [
-  ];
-
   # Packages
   environment.systemPackages = with pkgs; [
     # Terminal
@@ -85,6 +80,8 @@
     podman-compose
     adwaita-icon-theme
   ];
+
+  # Fonts
   fonts = {
     enableDefaultPackages = false;
     packages = with pkgs; [
