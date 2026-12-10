@@ -33,7 +33,7 @@
     '';
     font = {
       name = "Inter Nerd Font";
-      size = 12;
+      size = 11;
     };
   };
 }
