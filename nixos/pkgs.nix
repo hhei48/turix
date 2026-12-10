@@ -96,18 +96,18 @@
       defaultFonts = {
         serif = [
           "Tinos Nerd Font"
-          "LXGW WenKai TC"
-          "LXGW WenKai"
+          # "LXGW WenKai TC"
+          # "LXGW WenKai"
         ];
         sansSerif = [
           "Inter Nerd Font"
-          "LXGW WenKai TC"
-          "LXGW WenKai"
+          # "LXGW WenKai TC"
+          # "LXGW WenKai"
         ];
         monospace = [
           "JetBrainsMono Nerd Font Mono"
-          "LXGW WenKai TC"
-          "LXGW WenKai"
+          # "LXGW WenKai TC"
+          # "LXGW WenKai"
         ];
         emoji = [
           "WhatsApp Emoji"
