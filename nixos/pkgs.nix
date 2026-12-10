@@ -10,10 +10,8 @@
   nixpkgs.config.allowUnfree = true;
 
   # Fonts
+
   fonts.packages = with pkgs; [
-    inter-nerdfont
-    nerd-fonts.jetbrains-mono
-    nerd-fonts.tinos
   ];
 
   # Packages
@@ -87,4 +85,21 @@
     podman-compose
     adwaita-icon-theme
   ];
+  fonts = {
+    enableDefaultPackages = false;
+    packages = with pkgs; [
+      inter-nerdfont
+      nerd-fonts.jetbrains-mono
+      nerd-fonts.tinos
+      whatsapp-emoji-font
+    ];
+    fontconfig = {
+      defaultFonts = {
+        serif = [ "Tinos Nerd Font" ];
+        sansSerif = [ "Inter Nerd Font" ];
+        monospace = [ "JetBrainsMono Nerd Font Mono" ];
+        emoji = [ "WhatsApp Emoji" ];
+      };
+    };
+  };
 }
