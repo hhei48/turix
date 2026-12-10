@@ -85,20 +85,33 @@
   fonts = {
     enableDefaultPackages = false;
     packages = with pkgs; [
-      inter-nerdfont
-      nerd-fonts.jetbrains-mono
-      nerd-fonts.tinos
-      whatsapp-emoji-font
-      # noto-fonts-cjk-sans
-      lxgw-wenkai-tc
-      lxgw-wenkai
+      inter-nerdfont # Sans
+      nerd-fonts.jetbrains-mono # Mono
+      nerd-fonts.tinos # Serif
+      lxgw-wenkai-tc # Traditional Chinese
+      lxgw-wenkai # Simplified Chinese + Japanese + Korean
+      whatsapp-emoji-font # Emoji
     ];
     fontconfig = {
       defaultFonts = {
-        serif = [ "Tinos Nerd Font" ];
-        sansSerif = [ "Inter Nerd Font" ];
-        monospace = [ "JetBrainsMono Nerd Font Mono" ];
-        emoji = [ "WhatsApp Emoji" ];
+        serif = [
+          "Tinos Nerd Font"
+          "LXGW WenKai TC"
+          "LXGW WenKai"
+        ];
+        sansSerif = [
+          "Inter Nerd Font"
+          "LXGW WenKai TC"
+          "LXGW WenKai"
+        ];
+        monospace = [
+          "JetBrainsMono Nerd Font Mono"
+          "LXGW WenKai TC"
+          "LXGW WenKai"
+        ];
+        emoji = [
+          "WhatsApp Emoji"
+        ];
       };
     };
   };
