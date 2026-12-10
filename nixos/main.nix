@@ -10,7 +10,8 @@
   imports = [
     ./hardware.nix
     ./settings/misc.nix
-    ./pkgs.nix
+    ./pkgs/dev.nix
+    ./pkgs/pkgs.nix
     ./settings/programs.nix
     ./settings/shell.nix
     ./settings/system.nix

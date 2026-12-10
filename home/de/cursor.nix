@@ -21,19 +21,8 @@
     gtk3.extraConfig = {
       "gtk-cursor-theme-name" = "Bibata-Modern-Ice";
     };
-    gtk4.extraConfig = {
-      Settings = ''
-        gtk-cursor-theme-name=Bibata-Modern-Ice
-      '';
-    };
-    gtk4.extraCss = ''
-      * {
-        font-family: "Inter", sans-serif;
-      }
+    gtk4.extraConfig.Settings = ''
+      gtk-cursor-theme-name=Bibata-Modern-Ice
     '';
-    font = {
-      name = "Inter Nerd Font";
-      size = 11;
-    };
   };
 }
