@@ -10,8 +10,7 @@
       inter-nerdfont # Sans
       nerd-fonts.jetbrains-mono # Mono
       nerd-fonts.tinos # Serif
-      lxgw-wenkai-tc # Traditional Chinese
-      lxgw-wenkai # Simplified Chinese + Japanese + Korean
+      noto-fonts-cjk-sans # CJK, I like wenkai but its very wonkey for numbers and some english
       whatsapp-emoji-font # Emoji
     ];
     fontconfig = {
