@@ -25,8 +25,7 @@
   programs.nh = {
     enable = true;
     flake = "/home/hei/turix";
-    # nh clean all
-    # Only 1 previous configuration remains
+    # nh clean all --keep 7
     clean.enable = true;
     clean.extraArgs = "--keep 7";
   };

@@ -21,7 +21,6 @@
     cambalache
     gitte
     antigravity-hub
-    opencode-desktop
     # Auxilary
     gcc
     zed-wakatime-ls
